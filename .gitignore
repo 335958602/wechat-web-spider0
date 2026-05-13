@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.env/
+
+# 敏感数据
+爬取数据/latest_cookie.txt
+爬取数据/probe_results_*.json
+爬取数据/贝贝票商品数据_*.xlsx
+
+# 抓取的页面（可能包含敏感内容）
+爬取数据/fetched_pages/
+
+# Excel 输出（可重新生成）
+*.xlsx
+
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
